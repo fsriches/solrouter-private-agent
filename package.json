@@ -1,0 +1,22 @@
+{
+  "name": "solrouter-private-agent",
+  "version": "1.0.0",
+  "description": "Private AI trading research agent powered by SolRouter encrypted inference on Solana",
+  "main": "src/agent.js",
+  "scripts": {
+    "start": "node src/agent.js",
+    "research": "node src/agent.js research",
+    "risk": "node src/agent.js analyze-risk",
+    "strategy": "node src/agent.js strategy",
+    "demo": "node src/agent.js demo"
+  },
+  "keywords": ["solana","solrouter","encrypted-ai","trading-agent","private-inference","tee","arcium"],
+  "author": "ocean",
+  "license": "MIT",
+  "dependencies": {
+    "@solrouter/sdk": "^1.0.1",
+    "@solana/web3.js": "^1.95.0",
+    "dotenv": "^16.4.0",
+    "chalk": "^4.1.2"
+  }
+}
